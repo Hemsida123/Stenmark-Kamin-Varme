@@ -1,0 +1,71 @@
+{
+  "domain": "https://stkv.se",
+  "retrieved": "2026-12-17",
+  "assets": [
+    {
+      "url": "https://stkv.se/onewebmedia/Black.svg?withoutEnlargement&resize=110,29",
+      "role": "logo",
+      "alt": "",
+      "file": "00-logo.svg",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/Bilde.jpeg?etag=W%2F%223a0ae-1a0e3b783d0%22&sourceContentType=image%2Fjpeg&quality=85&progressive",
+      "role": "hero",
+      "alt": "Eldstad ur Stenmarks bildmaterial",
+      "file": "01-hero.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/Bilde%202.jpeg",
+      "role": "photo",
+      "alt": "Kamin och hantverk ur Stenmarks bildmaterial",
+      "file": "02-photo.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/esse-lightheart-hut-front_v1.jpg",
+      "role": "photo",
+      "alt": "Kamin och hantverk ur Stenmarks bildmaterial",
+      "file": "03-photo.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/77c45007-2c66-49c5-9f0e-3f716b06de97_v2.jpg",
+      "role": "photo",
+      "alt": "Kamin och hantverk ur Stenmarks bildmaterial",
+      "file": "04-photo.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/IMG_5530.jpeg",
+      "role": "photo",
+      "alt": "Kamin och hantverk ur Stenmarks bildmaterial",
+      "file": "05-photo.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/120603139_357230825417670_2201462230974433931_n.jpg?etag=W%2F%22b1e02-18ed1ef9820%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=255%2B256&extract=28%2B0%2B194%2B256&quality=85",
+      "role": "team",
+      "alt": "Joshua och Wenche Stenmark",
+      "file": "06-team.webp",
+      "key": "stkv"
+    },
+    {
+      "url": "https://impro.usercontent.one/appid/oneComWsb/domain/stkv.se/media/stkv.se/onewebmedia/IMG-0214.jpg?etag=W%2F%221f845e-18dc2639e48%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=237%2B316&extract=48%2B7%2B189%2B256&quality=85",
+      "role": "team",
+      "alt": "Joshua och Wenche Stenmark",
+      "file": "07-team.webp",
+      "key": "stkv"
+    }
+  ],
+  "rating": [
+    4.9,
+    16,
+    "ChIJB0FRYY1bXEYRSq0Fl70hjRw"
+  ],
+  "trustpilot": null,
+  "reco": null,
+  "quotes_source": null,
+  "video": null
+}
